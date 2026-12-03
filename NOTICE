@@ -1,0 +1,18 @@
+SysIPCamView
+Copyright 2026 Jose Rodriguez Arroyo
+
+Developer: Jose Rodriguez Arroyo <jrpcone@gmail.com>
+Website:   https://microrepair.net
+Source:    https://github.com/jorodriguezpr/sysipcamview
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It uses these third-party components, each under its own license:
+- Qt for Python (PySide6), LGPL-3.0
+- PyAV and FFmpeg, BSD-3-Clause / LGPL-2.1+
+- NumPy, BSD-3-Clause
+
+The Android app (android/ in the public repository) uses:
+- AndroidX, Material Components and Jetpack Media3 (ExoPlayer), Apache-2.0
+- Kotlin and kotlinx.coroutines, Apache-2.0
+- OkHttp, Apache-2.0

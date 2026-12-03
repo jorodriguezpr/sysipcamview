@@ -1,0 +1,14 @@
+SysIPCamViewApk (Android app of SysIPCamView)
+Copyright 2026 Jose Rodriguez Arroyo
+
+Developer: Jose Rodriguez Arroyo <jrpcone@gmail.com>
+Website:   https://microrepair.net
+Source:    https://github.com/jorodriguezpr/sysipcamview
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It uses these third-party components, each under its own license:
+- AndroidX, Material Components and Jetpack Media3 (ExoPlayer), Apache-2.0
+- Kotlin and kotlinx.coroutines, Apache-2.0
+- OkHttp, Apache-2.0
+- WireGuard Android tunnel library (com.wireguard.android:tunnel), Apache-2.0

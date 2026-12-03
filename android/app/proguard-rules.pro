@@ -1,0 +1,3 @@
+-keep class net.microrepair.sysipcamviewapk.** { *; }
+-keep class androidx.media3.** { *; }
+-dontwarn org.xmlpull.v1.**
